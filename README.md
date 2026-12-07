@@ -51,7 +51,6 @@ Analysis of how real-life crime news migrates from socio-political reporting int
 ## Hypotheses and criteria
 
 
-
 ## Datasets
 Pushshift Reddit dataset (Academic Torrents) - monthly dumps of comments and submissions, October 2025 - May 2026
 
@@ -83,10 +82,6 @@ Our processed dataset (Parquet): https://drive.google.com/drive/u/0/folders/1xFq
 - Because our dataset covers selected Reddit communities and sample ddiscussions, the findings cannot be automatically generalised to all true crime audiences or other platforms, nor do they establish causality or prove that individual users change their attitudes over time.
 
 ## How to reproduce 
-
-## How to reproduce
-
-
 
 ## Our perspectives
 Future research should expand manual validation, refine contextual classification with fine-tuned Transformer models or carefully validated LLM annotation, and analyse complete discussion threads rather than isolated comments, while drawing larger, cross-platform samples to test whether these patterns hold beyond Reddit.
