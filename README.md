@@ -10,7 +10,36 @@ Anastasia Bezkorovaina - aa.bezkorovaina@ukma.edu.ua
 Marharyta Bondarenko - ms.bondarenko@ukma.edu.ua
 
 # Structure
-
+```text
+css-truecrime/
+├── final-analysis/
+│   ├── LLM/                                #LLM
+│   │   ├── 2_llm_timeline.ipynb
+│   │   ├── 3_llm_communities.ipynb
+│   │   ├── regexes.py
+│   │   ├── timeline_sample.csv
+│   │   ├── timeline_labeled.csv
+│   │   ├── communities_sample_v2.csv       # Sample across 4 subreddit domains
+│   │   ├── communities_labeled_v2.csv
+│   │   ├── disagreements_labeled2.csv
+│   │   └── human_validation_filled.csv
+│   ├── clean/
+│   │   ├── comments.ipynb                  # Cleaning comments
+│   │   ├── submissions.ipynb               # Cleaning submissions
+│   │   └── finalmerge.ipynb                # Union comments and submissions
+│   ├── report/
+│   │   └── 4_2.pdf                         # Report
+│   ├── visualisations/
+│   │   ├── Part1.ipynb                     # Visuals  part 1
+│   │   ├── visual_part2.ipynb              # Visuals  part 2
+│   │   └── README.md
+│   ├── metrix.ipynb
+│   └── README.md                           # Analysis overview
+├── .gitignore
+├── LICENSE
+├── README.md                               # Final overview
+└── requirements.txt
+````
 
 # Research overview
 
