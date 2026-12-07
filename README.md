@@ -9,6 +9,9 @@ Anastasia Bezkorovaina - aa.bezkorovaina@ukma.edu.ua
 
 Marharyta Bondarenko - ms.bondarenko@ukma.edu.ua
 
+# Structure
+
+
 # Research overview
 
 this repository contains only the last past of project (homework 4), although everything, which was needed to be done in previous parts, is included in this piece of work. Why are previous ones are not here? We had problems with previous data, so result of our work was not actual and every analysis must have been adjusted according to our new data.
