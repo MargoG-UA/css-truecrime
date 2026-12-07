@@ -10,6 +10,9 @@ Anastasia Bezkorovaina - aa.bezkorovaina@ukma.edu.ua
 Marharyta Bondarenko - ms.bondarenko@ukma.edu.ua
 
 # Research overview
+
+this repository contains only the last past of project (homework 4), although everything, which was needed to be done in previous parts, is included in this piece of work. Why are previous ones are not here? We had problems with previous data, so result of our work was not actual and every analysis must have been adjusted according to our new data.
+
 ## Topic
 Analysis of how real-life crime news migrates from socio-political reporting into entertainment, pop-culture, and fandom spaces on Reddit over an 8-month period (October 2025 – May 2026), examining content moderation (18+ / NSFW tags), temporal attention dynamics, narrative framing, and audience sentiment toward perpetrators versus victims.
 
