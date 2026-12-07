@@ -54,7 +54,7 @@ Analysis of how real-life crime news migrates from socio-political reporting int
 ## Datasets
 Pushshift Reddit dataset (Academic Torrents) - monthly dumps of comments and submissions, October 2025 - May 2026
 
-Our processed dataset (Parquet): https://drive.google.com/drive/u/0/folders/1xFq-90Qc1tP-tQzTy_o-GjxuGRmLhpLI 
+Our processed dataset (Parquet and original files): https://drive.google.com/drive/u/0/folders/1xFq-90Qc1tP-tQzTy_o-GjxuGRmLhpLI 
 
 ## Selected subreddits:
 ### - worldnews, politics, truecrime:
