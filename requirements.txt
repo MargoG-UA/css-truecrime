@@ -1,0 +1,27 @@
+# Data Collection & Parsing
+zstandard
+orjson
+
+# Data Processing & Storage
+pandas
+numpy
+pyarrow
+duckdb
+
+# Visualization
+matplotlib
+seaborn
+
+# Statistical Analysis
+scipy
+statsmodels
+scikit-learn
+
+# LLM Classification & Environment
+google-genai
+pydantic
+python-dotenv
+
+# Jupyter Notebooks
+jupyter
+ipykernel
