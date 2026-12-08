@@ -82,6 +82,26 @@ Our processed dataset (Parquet and original files): https://drive.google.com/dri
 - Because our dataset covers selected Reddit communities and sample ddiscussions, the findings cannot be automatically generalised to all true crime audiences or other platforms, nor do they establish causality or prove that individual users change their attitudes over time.
 
 ## How to reproduce 
+### Requirements
+- Python 3.11+ and pip (libraries: `duckdb`, `pandas`, `pyarrow`, `numpy`, `matplotlib`, `seaborn`, `zstandard`; plus `google-genai` and `pydantic` for LLM classification)
+- Disk space & RAM: At least 30–50 GB of free disk space (for raw Pushshift `.zst` monthly dumps covering Oct 2025 – May 2026, intermediate merged CSVs up to ~15.5+ GB, and the final compressed `.parquet` dataset of ~4.6+ GB) and 16 GB RAM recommended (8 GB minimum, streaming filtering uses ~2.75 GB RAM, while DuckDB queries the multi-GB Parquet dataset directly)
+- Gemini API key required only for `04-llm-classification` (uses the `google-genai` SDK with `gemini-3.5-flash-lite` and `gemini-3.1-flash-lite`)
+
+### 1. Set up the environment
+
+
+### 2. Get the data
+**option a)** Download reddit_final_dataset.parquet from the link in the Datasets section.
+**option b)** Download the monthly RC_YYYY-MM.zst (comments) and RS_YYYY-MM.zst (submissions) files from 2025-10 to 2026-05 from Academic Torrents into a local data/raw/ folder. Transform them into .csv, use the scripts from https://github.com/SanGreel/reddit-dump-extractor to decompress .zst files, filter by topic or subreddit, and export to CSV. Clean, merge and convert to Parquet
+
+### 3. Run the analysis
+
+### 4. LLM classification
+
+
+
+## Reports
+True Crime - genre that balances on the edge (final)	|  reports/final_report.pdf
 
 ## Our perspectives
 Future research should expand manual validation, refine contextual classification with fine-tuned Transformer models or carefully validated LLM annotation, and analyse complete discussion threads rather than isolated comments, while drawing larger, cross-platform samples to test whether these patterns hold beyond Reddit.
