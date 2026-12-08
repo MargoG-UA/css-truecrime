@@ -66,8 +66,6 @@ Our processed dataset (Parquet and original files): https://drive.google.com/dri
 ### Final dataset: 48,268,522 comments, 2,939,908 submissions, 17 columns.
 
 ## Reports
-- HW 2: Dataset collection and understanding	reports/H2_TrueSlay.pdf reports/3_0_2.pdf
-- HW 3: Exploratory data analysis	reports/3_2.pdf
 - HW 4: True Crime - genre that balances on the edge	reports/4_2.pdf
 
 ## Key findings
