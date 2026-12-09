@@ -99,7 +99,7 @@ Our processed dataset (Parquet and original files): https://drive.google.com/dri
 
 
 ## Reports
-True Crime - genre that balances on the edge (final)	|  reports/final_report.pdf
+True Crime - a genre that balances on the edge (final)	|  reports/final_report.pdf
 
 ## Our perspectives
 Future research should expand manual validation, refine contextual classification with fine-tuned Transformer models or carefully validated LLM annotation, and analyse complete discussion threads rather than isolated comments, while drawing larger, cross-platform samples to test whether these patterns hold beyond Reddit.
